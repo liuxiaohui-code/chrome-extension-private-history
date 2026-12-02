@@ -1,0 +1,50 @@
+# ================
+# OS & 系统文件
+# ================
+Thumbs.db
+Thumbs.db:encryptable
+thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+.DS_Store
+.DS_Store?
+._*
+.AppleDouble
+.LSOverride
+
+# ================
+# 编辑器 / IDE
+# ================
+.vscode/
+.idea/
+*.swp
+*.swo
+.trae-html-share-packages/
+.screenshots/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ================
+# 临时文件
+# ================
+*.tmp
+*.bak
+*.log
+*.cache
+
+# ================
+# 浏览器扩展打包
+# ================
+*.crx
+*.pem
+*.zip
+
+# ================
+# 依赖与构建（如未来引入）
+# ================
+node_modules/
+dist/
+build/

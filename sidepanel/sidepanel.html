@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>浏览历史</title>
+  <link rel="stylesheet" href="./sidepanel.css">
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="app-title">
+        <h1>浏览历史</h1>
+        <span id="totalCount" class="total-count">0</span>
+      </div>
+      <div class="header-actions">
+        <button id="addDomainBtn" class="icon-btn" title="新增私密域名">+</button>
+        <button id="clearBtn" class="text-btn danger" title="清空全部记录">清空</button>
+      </div>
+    </header>
+
+    <ul id="domainList" class="domain-list"></ul>
+    <div id="emptyState" class="empty">暂无私密浏览记录</div>
+  </div>
+
+  <!-- 新增域名对话框 -->
+  <div id="dialogOverlay" class="dialog-overlay hidden">
+    <div class="dialog">
+      <h4>新增私密域名</h4>
+      <p class="dialog-tip">支持 <code>example.com</code>（匹配子域名）或 <code>*.github.com</code>（仅匹配子域名）</p>
+      <input type="text" id="newDomainInput" placeholder="例如：example.com 或 *.github.com" />
+      <div class="dialog-actions">
+        <button id="dialogCancelBtn" class="text-btn">取消</button>
+        <button id="dialogConfirmBtn" class="text-btn primary">添加</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./sidepanel.js" type="module"></script>
+</body>
+</html>

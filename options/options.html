@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>私密历史记录管家 - 设置</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="page">
+    <h1>设置</h1>
+
+    <section class="card">
+      <h2>是否删除原有浏览器历史记录</h2>
+      <p class="desc">对已配置的私密域名生效，决定访问这些站点时如何处理浏览器原生历史。</p>
+
+      <div class="radio-group" role="radiogroup" aria-label="是否删除原有浏览器历史记录">
+        <label class="radio-option">
+          <input type="radio" name="historyMode" value="delete">
+          <span class="radio-text">
+            <strong>是</strong>
+            <span class="hint">删除浏览器原生记录，只保留扩展内的副本</span>
+          </span>
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="historyMode" value="copy">
+          <span class="radio-text">
+            <strong>否</strong>
+            <span class="hint">只复制记录到扩展，浏览器原生历史保持不变</span>
+          </span>
+        </label>
+      </div>
+
+      <p id="status" class="status" aria-live="polite"></p>
+    </section>
+
+    <p class="footnote">私密域名的增删请在侧边栏中进行。</p>
+  </main>
+
+  <script src="options.js" type="module"></script>
+</body>
+</html>
